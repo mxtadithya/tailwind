@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mock2</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div class="w-full h-screen flex flex-rows bg-blue-100">
+        <div
+            class="main bg-[url(./bg-sidebar-desktop.svg)] bg-full w-100px h-screen bg-no-repeat p-8 text-white flex flex-col gap-5">
+            <div class="1 flex flex-rows gap-5">
+                <div class="h-10 w-10 rounded-full border-2 text-center pt-2 hover:bg-blue-200">1</div>
+                <div class="step1">step1
+                    <div class="info font-bold">your info</div>
+                </div>
+            </div>
+            <div class="2 flex flex-rows gap-5">
+                <div class="h-10 w-10 rounded-full border-2 text-center pt-2 hover:bg-blue-200">2</div>
+                <div class="step2">step2
+                    <div class="plan font-bold">select plan</div>
+                </div>
+            </div>
+            <div class="3 flex flex-rows gap-5">
+                <div class="h-10 w-10 rounded-full border-2 text-center pt-2 hover:bg-blue-200">3</div>
+                <div class="step3">step3
+                    <div class="ons font-bold">add ons</div>
+                </div>
+            </div>
+            <div class="4 flex flex-rows gap-5">
+                <div class="h-10 w-10 rounded-full border-2 text-center pt-2 hover:bg-blue-200">4</div>
+                <div class="step4">step4
+                    <div class="summary font-bold">summary</div>
+                </div>
+            </div>
+        </div>
+        <div class="p-30 flex flex-col">
+            <h1 class="font-bold text-5xl leading-3">personal info</h1>
+            <p class="leading-30 font-bold backdrop-opacity-50 text-gray-500">please provide your name,emailaddress,and phonenumber</p>
+            <label for="name">name</label>
+            <input class="border-1 rounded-md" type="text" placeholder="e.g.stephen king" name="name" id="name"><br>
+            <label for="email">email address</label>
+            <input class="border-1 rounded-md" type="email" placeholder="e.g.stephenking@lorem.com" name="email" id="email"><br>
+            <label for="phonenumber">phonenumber</label>
+            <input class="border-1 rounded-md" type="text" placeholder="e.g.+1234567890" name="phonenumber" id="phonenumber"><br>
+            <div class="w-full h-12 flex justify-end">
+                <input class="bg-blue-900 text-center border-2 w-25 h-12 text-white rounded-full p-2 " type="button" value="next step">
+            </div>
+
+        </div>
+        
+    </div>
+</body>
+
+</html>
